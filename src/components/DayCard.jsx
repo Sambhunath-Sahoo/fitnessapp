@@ -28,14 +28,26 @@ export default function DayCard({ day, isOpen, onToggle, checked, onToggleExerci
                   const isChecked = !!checked[key]
                   return (
                     <li className="exercise-item" key={key}>
-                      <div
-                        className={`ex-check${isChecked ? ' checked' : ''}`}
-                        onClick={() => onToggleExercise(key)}
-                      >
-                        {isChecked ? '✓' : ''}
+                      <div className="exercise-row">
+                        <div
+                          className={`ex-check${isChecked ? ' checked' : ''}`}
+                          onClick={() => onToggleExercise(key)}
+                        >
+                          {isChecked ? '✓' : ''}
+                        </div>
+                        <div className={`ex-name${isChecked ? ' done' : ''}`}>{ex.name}</div>
+                        <div className="ex-detail">{ex.detail}</div>
                       </div>
-                      <div className={`ex-name${isChecked ? ' done' : ''}`}>{ex.name}</div>
-                      <div className="ex-detail">{ex.detail}</div>
+                      {ex.video && (
+                        <iframe
+                          className="ex-video"
+                          src={`https://www.youtube.com/embed/${ex.video}`}
+                          title={ex.name}
+                          loading="lazy"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                        />
+                      )}
                     </li>
                   )
                 })}

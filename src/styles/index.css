@@ -115,8 +115,10 @@ h1 span { color: var(--accent); }
 .session-icon { font-size: 14px; }
 
 .exercise-list { list-style: none; }
-.exercise-item { display: flex; align-items: flex-start; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.exercise-item { display: flex; flex-direction: column; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
 .exercise-item:last-child { border-bottom: none; }
+
+.exercise-row { display: flex; align-items: flex-start; gap: 12px; }
 
 .ex-check {
   width: 18px; height: 18px; border: 1px solid var(--border); border-radius: 2px; cursor: pointer;
@@ -130,6 +132,11 @@ h1 span { color: var(--accent); }
 .ex-name.done { text-decoration: line-through; color: var(--text-muted); }
 
 .ex-detail { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--accent2); white-space: nowrap; }
+
+.ex-video {
+  width: 200px; height: 112px; margin-left: 30px; border: 1px solid var(--border); border-radius: 4px;
+  background: var(--surface2);
+}
 
 /* DIET SECTION */
 .diet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 8px; }
