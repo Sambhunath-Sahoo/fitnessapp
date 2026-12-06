@@ -36,18 +36,19 @@ export default function DayCard({ day, isOpen, onToggle, checked, onToggleExerci
                           {isChecked ? '✓' : ''}
                         </div>
                         <div className={`ex-name${isChecked ? ' done' : ''}`}>{ex.name}</div>
+                        {ex.video && (
+                          <a
+                            className="ex-video-link"
+                            href={`https://www.youtube.com/watch?v=${ex.video}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={(e) => e.stopPropagation()}
+                          >
+                            ▶ Watch
+                          </a>
+                        )}
                         <div className="ex-detail">{ex.detail}</div>
                       </div>
-                      {ex.video && (
-                        <iframe
-                          className="ex-video"
-                          src={`https://www.youtube.com/embed/${ex.video}`}
-                          title={ex.name}
-                          loading="lazy"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                          allowFullScreen
-                        />
-                      )}
                     </li>
                   )
                 })}
