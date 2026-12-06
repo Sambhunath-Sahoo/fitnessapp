@@ -1,11 +1,12 @@
-import { stats } from '../data/plan.js'
+import { stats, setupCopy } from '../data/plan.js'
 
-export default function Header() {
+export default function Header({ setup }) {
+  const copy = setupCopy[setup] ?? setupCopy.home
   return (
     <header>
-      <div className="header-badge">25Y · Male · Home Workout</div>
+      <div className="header-badge">{copy.badge}</div>
       <h1>BURN <span>BELLY</span><br />FAT PLAN</h1>
-      <p className="header-sub">2 sessions/day · No gym · Skipping + Bodyweight · Indian diet</p>
+      <p className="header-sub">{copy.sub}</p>
       <div className="stats-row">
         {stats.map((s) => (
           <div className="stat" key={s.label}>

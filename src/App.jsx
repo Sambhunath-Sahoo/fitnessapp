@@ -6,6 +6,8 @@ import DietTab from './components/DietTab.jsx'
 import TipsTab from './components/TipsTab.jsx'
 import ProgressTab from './components/ProgressTab.jsx'
 import ThemeSwitcher from './components/ThemeSwitcher.jsx'
+import SetupSwitcher from './components/SetupSwitcher.jsx'
+import { days, gymDays } from './data/plan.js'
 
 function useLocalStorage(key, initial) {
   const [value, setValue] = useState(() => {
@@ -34,10 +36,15 @@ export default function App() {
   const [openDay, setOpenDay] = useState('day1')
   const [checked, setChecked] = useLocalStorage('fitness-checked', {})
   const [weekDone, setWeekDone] = useLocalStorage('fitness-week-done', Array(7).fill(false))
+  const [setup, setSetup] = useLocalStorage('fitness-setup', 'home')
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme === 'dark' ? '' : theme)
   }, [theme])
+
+  useEffect(() => {
+    setOpenDay(setup === 'gym' ? 'gday1' : 'day1')
+  }, [setup])
 
   const toggleExercise = (key) => {
     setChecked((prev) => ({ ...prev, [key]: !prev[key] }))
@@ -53,13 +60,15 @@ export default function App() {
 
   return (
     <>
+      <SetupSwitcher setup={setup} setSetup={setSetup} />
       <ThemeSwitcher theme={theme} setTheme={setTheme} />
       <div className="container">
-        <Header />
+        <Header setup={setup} />
         <NavTabs active={activeTab} setActive={setActiveTab} />
 
         {activeTab === 'week' && (
           <WeekTab
+            days={setup === 'gym' ? gymDays : days}
             openDay={openDay}
             setOpenDay={setOpenDay}
             checked={checked}

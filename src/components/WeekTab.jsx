@@ -1,7 +1,6 @@
-import { days } from '../data/plan.js'
 import DayCard from './DayCard.jsx'
 
-export default function WeekTab({ openDay, setOpenDay, checked, onToggleExercise }) {
+export default function WeekTab({ days, openDay, setOpenDay, checked, onToggleExercise }) {
   return (
     <div id="tab-week" className="tab-content active">
       {days.map((day) => (

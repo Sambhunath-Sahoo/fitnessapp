@@ -5,6 +5,11 @@ export const stats = [
   { num: '8W', label: 'Visible Results' },
 ]
 
+export const setupCopy = {
+  home: { badge: '25Y · Male · Home Workout', sub: '2 sessions/day · No gym · Skipping + Bodyweight · Indian diet' },
+  gym: { badge: '25Y · Male · Gym Workout', sub: '2 sessions/day · Gym Equipment · Machines + Free Weights · Indian diet' },
+}
+
 export const days = [
   {
     id: 'day1', num: '01', name: 'MONDAY — HIIT + CORE', type: 'High Intensity · Full Burn Day',
@@ -138,6 +143,152 @@ export const days = [
   },
   {
     id: 'day7', num: '07', name: 'SUNDAY — FULL REST', type: 'Recovery · Recharge',
+    tags: ['rest'],
+    sessions: [
+      { type: 'morning', variant: 'rest', icon: '🧘', title: 'Full Rest Day — Body Recovery', exercises: [
+        { name: 'Sleep 8+ hours — non-negotiable', detail: 'Essential' },
+        { name: 'Light body stretching', detail: '15 min' },
+        { name: 'Pranayama / Deep breathing', detail: '10 min' },
+        { name: 'Plan meals for next week', detail: '5 min' },
+        { name: 'Drink 3L+ water', detail: 'All day' },
+      ]},
+    ],
+  },
+]
+
+export const gymDays = [
+  {
+    id: 'gday1', num: '01', name: 'MONDAY — HIIT + CORE', type: 'High Intensity · Full Burn Day',
+    tags: ['morning', 'evening'],
+    sessions: [
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Cardio Machine HIIT', exercises: [
+        { name: 'Warm-up: Treadmill incline walk', detail: '5 min' },
+        { name: 'Treadmill Sprints', detail: '4 × 2 min' },
+        { name: 'Battle Ropes', detail: '4 × 30 sec' },
+        { name: 'Rowing Machine Intervals', detail: '4 × 500m' },
+        { name: 'Assault Bike Sprints', detail: '4 × 45 sec' },
+        { name: 'Box Jumps', detail: '4 × 12 reps' },
+        { name: 'Treadmill Cool down', detail: '3 min slow' },
+      ]},
+      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Cable & Core Machines', exercises: [
+        { name: 'Cable Crunches', detail: '3 × 20 reps' },
+        { name: 'Hanging Leg Raises', detail: '3 × 15 reps' },
+        { name: 'Ab Wheel Rollout', detail: '3 × 12 reps' },
+        { name: 'Weighted Russian Twists', detail: '3 × 20 reps' },
+        { name: 'Decline Bench Sit-ups', detail: '3 × 15 reps' },
+        { name: 'Cable Woodchoppers', detail: '3 × 12 each' },
+        { name: 'Stretching / Cool down', detail: '10 min' },
+      ]},
+    ],
+  },
+  {
+    id: 'gday2', num: '02', name: 'TUESDAY — STRENGTH + CARDIO MACHINES', type: 'Muscle Building · Fat Burn',
+    tags: ['morning', 'evening'],
+    sessions: [
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Upper Body Strength', exercises: [
+        { name: 'Warm-up: Rowing Machine', detail: '5 min' },
+        { name: 'Barbell Bench Press', detail: '4 × 10 reps' },
+        { name: 'Incline Dumbbell Press', detail: '3 × 12 reps' },
+        { name: 'Lat Pulldown', detail: '3 × 12 reps' },
+        { name: 'Seated Cable Row', detail: '3 × 12 reps' },
+        { name: 'Dumbbell Shoulder Press', detail: '3 × 12 reps' },
+        { name: 'Tricep Rope Pushdown', detail: '3 × 15 reps' },
+      ]},
+      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Cardio Machine Intervals', exercises: [
+        { name: 'Assault Bike — Normal pace', detail: '3 min' },
+        { name: 'Rowing Machine Intervals', detail: '5 × 90 sec' },
+        { name: 'Battle Ropes', detail: '3 × 60 sec' },
+        { name: 'Treadmill Shadow-box Pace', detail: '4 × 2 min' },
+        { name: 'Jumping Jacks', detail: '3 × 50 reps' },
+        { name: 'Cool down stretching', detail: '10 min' },
+      ]},
+    ],
+  },
+  {
+    id: 'gday3', num: '03', name: 'WEDNESDAY — LOWER BODY + HIIT', type: 'Legs & Glutes · Metabolic Boost',
+    tags: ['morning', 'evening'],
+    sessions: [
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Lower Body Strength', exercises: [
+        { name: 'Stationary Bike warm-up', detail: '5 min' },
+        { name: 'Barbell Back Squats', detail: '4 × 10 reps' },
+        { name: 'Walking Lunges (Dumbbells)', detail: '3 × 15 each leg' },
+        { name: 'Romanian Deadlifts', detail: '4 × 12 reps' },
+        { name: 'Leg Press Machine', detail: '3 × 15 reps' },
+        { name: 'Leg Curl Machine', detail: '3 × 15 reps' },
+        { name: 'Standing Calf Raise Machine', detail: '3 × 20 reps' },
+      ]},
+      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — HIIT Circuit', exercises: [
+        { name: 'Treadmill Sprints', detail: '5 × 2 min' },
+        { name: 'Kettlebell Swings', detail: '4 × 20 reps' },
+        { name: 'Battle Ropes', detail: '4 × 40 sec' },
+        { name: 'Rowing Machine Sprint', detail: '4 × 250m' },
+        { name: 'Cool down + Stretching', detail: '10 min' },
+      ]},
+    ],
+  },
+  {
+    id: 'gday4', num: '04', name: 'THURSDAY — ACTIVE RECOVERY', type: 'Rest Day · Light Movement',
+    tags: ['rest'],
+    sessions: [
+      { type: 'morning', variant: 'rest', icon: '☀️', title: 'Morning — 6:00 AM (30 min) — Mobility & Foam Rolling', exercises: [
+        { name: 'Foam Rolling — full body', detail: '10 min' },
+        { name: 'Stationary Bike — easy spin', detail: '10 min' },
+        { name: 'Hip Flexor Stretch', detail: '2 min each' },
+        { name: 'Shoulder Mobility Drills', detail: '5 min' },
+        { name: 'Deep breathing / Anulom Vilom', detail: '5 min' },
+      ]},
+      { type: 'evening', variant: 'rest', icon: '🌙', title: 'Evening — Light Treadmill Walk + Rest', exercises: [
+        { name: 'Treadmill walk (flat, easy pace)', detail: '20–30 min' },
+        { name: 'Full body stretch', detail: '10 min' },
+      ]},
+    ],
+  },
+  {
+    id: 'gday5', num: '05', name: 'FRIDAY — MAX BURN DAY', type: 'Full Body · Peak Intensity',
+    tags: ['morning', 'evening'],
+    sessions: [
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Tabata on Machines', exercises: [
+        { name: 'Rowing Machine — 10 min continuous', detail: '10 min' },
+        { name: 'Tabata: Assault Bike (20s on/10s off)', detail: '8 rounds' },
+        { name: 'Tabata: Battle Ropes', detail: '8 rounds' },
+        { name: 'Tabata: Box Jumps', detail: '8 rounds' },
+        { name: 'Treadmill Finisher Sprint', detail: '5 min fast' },
+      ]},
+      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Full Body Strength', exercises: [
+        { name: 'Barbell Deadlifts', detail: '4 × 10 reps' },
+        { name: 'Barbell Bench Press', detail: '4 × 10 reps' },
+        { name: 'Barbell Back Squats', detail: '4 × 10 reps' },
+        { name: 'Assisted Pull-up Machine', detail: '3 × 10 reps' },
+        { name: 'Dumbbell Rows', detail: '3 × 12 each' },
+        { name: 'Cable Crunches', detail: '3 × 20 reps' },
+        { name: 'Cool down stretching', detail: '10 min' },
+      ]},
+    ],
+  },
+  {
+    id: 'gday6', num: '06', name: 'SATURDAY — CORE FOCUS + CARDIO', type: 'Belly Targeting · Endurance',
+    tags: ['morning', 'evening'],
+    sessions: [
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Core Machine Intensive', exercises: [
+        { name: "Captain's Chair Leg Raises", detail: '4 × 15 reps' },
+        { name: 'Cable Crunches', detail: '4 × 20 reps' },
+        { name: 'Ab Wheel Rollout', detail: '3 × 12 reps' },
+        { name: 'Weighted Plank (plate on back)', detail: '3 × 45 sec' },
+        { name: 'Hanging Windshield Wipers', detail: '3 × 10 each' },
+        { name: 'Decline Bench Sit-ups', detail: '3 × 20 reps' },
+        { name: 'Side Plank (each side)', detail: '3 × 45 sec' },
+      ]},
+      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Cardio Machine Long Session', exercises: [
+        { name: 'Rowing Machine — Steady pace', detail: '15 min' },
+        { name: 'Treadmill Sprint Intervals', detail: '5 × 60 sec' },
+        { name: 'Assault Bike — Shadow pace', detail: '3 × 3 min' },
+        { name: 'Jumping Jacks', detail: '3 × 60 sec' },
+        { name: 'Stretching', detail: '10 min' },
+      ]},
+    ],
+  },
+  {
+    id: 'gday7', num: '07', name: 'SUNDAY — FULL REST', type: 'Recovery · Recharge',
     tags: ['rest'],
     sessions: [
       { type: 'morning', variant: 'rest', icon: '🧘', title: 'Full Rest Day — Body Recovery', exercises: [

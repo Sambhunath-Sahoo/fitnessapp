@@ -196,6 +196,22 @@ footer span { color: var(--accent); }
   .tab-btn { padding: 12px 14px; font-size: 10px; }
 }
 
+/* SETUP SWITCHER */
+.setup-switcher { position: fixed; top: 20px; right: 150px; z-index: 1000; display: flex; background: var(--surface); border: 1px solid var(--border); border-radius: 2px; overflow: hidden; }
+.setup-option {
+  font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--text-muted); background: none; border: none; padding: 8px 14px; cursor: pointer;
+  white-space: nowrap; transition: all 0.2s ease;
+}
+.setup-option:hover { color: var(--text); }
+.setup-option.active { background: var(--accent); color: var(--bg); font-weight: 700; }
+[data-theme="light"] .setup-option.active { color: #fff; }
+
+@media (max-width: 600px) {
+  .setup-switcher { position: static; margin: 0 auto 12px; width: fit-content; }
+  .theme-switcher { position: fixed; top: 12px; right: 12px; }
+}
+
 /* THEME SWITCHER */
 .theme-switcher { position: fixed; top: 20px; right: 20px; z-index: 1000; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 
