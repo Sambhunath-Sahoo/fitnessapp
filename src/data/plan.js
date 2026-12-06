@@ -7,7 +7,7 @@ export const stats = [
 
 export const setupCopy = {
   home: { badge: '25Y · Male · Home Workout', sub: '1 session/day · No gym · Skipping + Bodyweight · Indian diet' },
-  gym: { badge: '25Y · Male · Gym Workout', sub: '1 session/day · Gym Equipment · Machines + Free Weights · Indian diet' },
+  gym: { badge: '25Y · Male · Gym Workout', sub: '1 session/day · Dumbbells Only · Push/Pull/Legs · Indian diet' },
 }
 
 export const days = [
@@ -114,47 +114,46 @@ export const days = [
 
 export const gymDays = [
   {
-    id: 'gday1', num: '01', name: 'MONDAY — HIIT + CORE', type: 'High Intensity · Full Burn Day',
+    id: 'gday1', num: '01', name: 'MONDAY — HIIT + CORE', type: 'Dumbbell HIIT · Fat Burn',
     tags: ['morning'],
     sessions: [
-      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Cardio Machine HIIT', exercises: [
-        { name: 'Warm-up: Treadmill incline walk', detail: '5 min' },
-        { name: 'Treadmill Sprints', detail: '4 × 2 min' },
-        { name: 'Battle Ropes', detail: '4 × 30 sec' },
-        { name: 'Rowing Machine Intervals', detail: '4 × 500m' },
-        { name: 'Assault Bike Sprints', detail: '4 × 45 sec' },
-        { name: 'Box Jumps', detail: '4 × 12 reps' },
-        { name: 'Treadmill Cool down', detail: '3 min slow' },
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Dumbbell HIIT + Core', exercises: [
+        { name: 'Warm-up: Jumping Jacks', detail: '5 min' },
+        { name: 'Dumbbell Thrusters', detail: '4 × 12 reps' },
+        { name: 'Dumbbell Swings', detail: '4 × 20 reps' },
+        { name: 'Renegade Rows (Dumbbells)', detail: '4 × 10 each' },
+        { name: 'Mountain Climbers', detail: '4 × 40 sec' },
+        { name: 'Plank Hold', detail: '3 × 45 sec' },
+        { name: 'Cool down stretching', detail: '5 min' },
       ]},
     ],
   },
   {
-    id: 'gday2', num: '02', name: 'TUESDAY — STRENGTH + CARDIO MACHINES', type: 'Muscle Building · Fat Burn',
+    id: 'gday2', num: '02', name: 'TUESDAY — PUSH DAY', type: 'Chest · Shoulders · Triceps',
     tags: ['morning'],
     sessions: [
-      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Upper Body Strength', exercises: [
-        { name: 'Warm-up: Rowing Machine', detail: '5 min' },
-        { name: 'Barbell Bench Press', detail: '4 × 10 reps' },
-        { name: 'Incline Dumbbell Press', detail: '3 × 12 reps' },
-        { name: 'Lat Pulldown', detail: '3 × 12 reps' },
-        { name: 'Seated Cable Row', detail: '3 × 12 reps' },
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Dumbbell Push Day', exercises: [
+        { name: 'Warm-up: Arm Circles + Push-ups', detail: '5 min' },
+        { name: 'Dumbbell Floor Press', detail: '4 × 12 reps' },
         { name: 'Dumbbell Shoulder Press', detail: '3 × 12 reps' },
-        { name: 'Tricep Rope Pushdown', detail: '3 × 15 reps' },
+        { name: 'Push-ups', detail: '3 × 15 reps' },
+        { name: 'Dumbbell Lateral Raises', detail: '3 × 15 reps' },
+        { name: 'Dumbbell Triceps Kickbacks', detail: '3 × 12 each' },
+        { name: 'Dumbbell Overhead Triceps Extension', detail: '3 × 12 reps' },
       ]},
     ],
   },
   {
-    id: 'gday3', num: '03', name: 'WEDNESDAY — LOWER BODY + HIIT', type: 'Legs & Glutes · Metabolic Boost',
+    id: 'gday3', num: '03', name: 'WEDNESDAY — LEG DAY', type: 'Legs & Glutes · Dumbbell',
     tags: ['morning'],
     sessions: [
-      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Lower Body Strength', exercises: [
-        { name: 'Stationary Bike warm-up', detail: '5 min' },
-        { name: 'Barbell Back Squats', detail: '4 × 10 reps' },
-        { name: 'Walking Lunges (Dumbbells)', detail: '3 × 15 each leg' },
-        { name: 'Romanian Deadlifts', detail: '4 × 12 reps' },
-        { name: 'Leg Press Machine', detail: '3 × 15 reps' },
-        { name: 'Leg Curl Machine', detail: '3 × 15 reps' },
-        { name: 'Standing Calf Raise Machine', detail: '3 × 20 reps' },
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Dumbbell Leg Day', exercises: [
+        { name: 'Warm-up: Bodyweight Squats', detail: '5 min' },
+        { name: 'Dumbbell Goblet Squats', detail: '4 × 15 reps' },
+        { name: 'Dumbbell Walking Lunges', detail: '3 × 12 each leg' },
+        { name: 'Dumbbell Romanian Deadlifts', detail: '4 × 12 reps' },
+        { name: 'Dumbbell Step-ups', detail: '3 × 12 each leg' },
+        { name: 'Dumbbell Calf Raises', detail: '3 × 20 reps' },
       ]},
     ],
   },
@@ -162,9 +161,9 @@ export const gymDays = [
     id: 'gday4', num: '04', name: 'THURSDAY — ACTIVE RECOVERY', type: 'Rest Day · Light Movement',
     tags: ['rest'],
     sessions: [
-      { type: 'morning', variant: 'rest', icon: '☀️', title: 'Morning — 6:00 AM (30 min) — Mobility & Foam Rolling', exercises: [
-        { name: 'Foam Rolling — full body', detail: '10 min' },
-        { name: 'Stationary Bike — easy spin', detail: '10 min' },
+      { type: 'morning', variant: 'rest', icon: '☀️', title: 'Morning — 6:00 AM (30 min) — Mobility & Light Walk', exercises: [
+        { name: 'Foam Rolling / Stretching — full body', detail: '10 min' },
+        { name: 'Brisk Walk', detail: '15 min' },
         { name: 'Hip Flexor Stretch', detail: '2 min each' },
         { name: 'Shoulder Mobility Drills', detail: '5 min' },
         { name: 'Deep breathing / Anulom Vilom', detail: '5 min' },
@@ -172,15 +171,17 @@ export const gymDays = [
     ],
   },
   {
-    id: 'gday5', num: '05', name: 'FRIDAY — MAX BURN DAY', type: 'Full Body · Peak Intensity',
+    id: 'gday5', num: '05', name: 'FRIDAY — PULL + FULL BODY', type: 'Back · Full Body · Max Burn',
     tags: ['morning'],
     sessions: [
-      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Tabata on Machines', exercises: [
-        { name: 'Rowing Machine — 10 min continuous', detail: '10 min' },
-        { name: 'Tabata: Assault Bike (20s on/10s off)', detail: '8 rounds' },
-        { name: 'Tabata: Battle Ropes', detail: '8 rounds' },
-        { name: 'Tabata: Box Jumps', detail: '8 rounds' },
-        { name: 'Treadmill Finisher Sprint', detail: '5 min fast' },
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Dumbbell Pull + Full Body', exercises: [
+        { name: 'Warm-up: Jumping Jacks', detail: '5 min' },
+        { name: 'Dumbbell Bent-over Rows', detail: '4 × 12 reps' },
+        { name: 'Dumbbell Deadlifts', detail: '4 × 10 reps' },
+        { name: 'Renegade Rows (Dumbbells)', detail: '3 × 10 each' },
+        { name: 'Push-ups', detail: '3 × 15 reps' },
+        { name: 'Dumbbell Squat to Press', detail: '3 × 12 reps' },
+        { name: 'Cool down stretching', detail: '5 min' },
       ]},
     ],
   },
@@ -188,14 +189,14 @@ export const gymDays = [
     id: 'gday6', num: '06', name: 'SATURDAY — CORE FOCUS + CARDIO', type: 'Belly Targeting · Endurance',
     tags: ['morning'],
     sessions: [
-      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Core Machine Intensive', exercises: [
-        { name: "Captain's Chair Leg Raises", detail: '4 × 15 reps' },
-        { name: 'Cable Crunches', detail: '4 × 20 reps' },
-        { name: 'Ab Wheel Rollout', detail: '3 × 12 reps' },
-        { name: 'Weighted Plank (plate on back)', detail: '3 × 45 sec' },
-        { name: 'Hanging Windshield Wipers', detail: '3 × 10 each' },
-        { name: 'Decline Bench Sit-ups', detail: '3 × 20 reps' },
+      { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Core + Cardio', exercises: [
+        { name: 'Plank', detail: '4 × 60 sec' },
         { name: 'Side Plank (each side)', detail: '3 × 45 sec' },
+        { name: 'Dumbbell Russian Twists', detail: '4 × 20 reps' },
+        { name: 'Leg Raises', detail: '4 × 15 reps' },
+        { name: 'Bicycle Crunches', detail: '4 × 25 reps' },
+        { name: 'Jump Rope / Jog on Spot', detail: '10 min' },
+        { name: 'Stretching', detail: '5 min' },
       ]},
     ],
   },
