@@ -1,19 +1,19 @@
 export const stats = [
-  { num: '2H', label: 'Daily Training' },
+  { num: '1H', label: 'Daily Training' },
   { num: '5', label: 'Workout Days' },
-  { num: '~600', label: 'Cal/Day Burn' },
+  { num: '~350', label: 'Cal/Day Burn' },
   { num: '8W', label: 'Visible Results' },
 ]
 
 export const setupCopy = {
-  home: { badge: '25Y · Male · Home Workout', sub: '2 sessions/day · No gym · Skipping + Bodyweight · Indian diet' },
-  gym: { badge: '25Y · Male · Gym Workout', sub: '2 sessions/day · Gym Equipment · Machines + Free Weights · Indian diet' },
+  home: { badge: '25Y · Male · Home Workout', sub: '1 session/day · No gym · Skipping + Bodyweight · Indian diet' },
+  gym: { badge: '25Y · Male · Gym Workout', sub: '1 session/day · Gym Equipment · Machines + Free Weights · Indian diet' },
 }
 
 export const days = [
   {
     id: 'day1', num: '01', name: 'MONDAY — HIIT + CORE', type: 'High Intensity · Full Burn Day',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — HIIT Cardio', exercises: [
         { name: 'Warm-up: Easy skipping', detail: '5 min' },
@@ -24,20 +24,11 @@ export const days = [
         { name: 'Jump Squats', detail: '4 × 15 reps' },
         { name: 'Skipping — Cool down', detail: '3 min slow' },
       ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Core Blast', exercises: [
-        { name: 'Plank Hold', detail: '3 × 60 sec' },
-        { name: 'Bicycle Crunches', detail: '3 × 20 reps' },
-        { name: 'Leg Raises', detail: '3 × 15 reps' },
-        { name: 'Russian Twists', detail: '3 × 20 reps' },
-        { name: 'Reverse Crunches', detail: '3 × 15 reps' },
-        { name: 'Dead Bug', detail: '3 × 10 each' },
-        { name: 'Stretching / Cool down', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'day2', num: '02', name: 'TUESDAY — STRENGTH + SKIPPING', type: 'Muscle Building · Fat Burn',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Upper Body Strength', exercises: [
         { name: 'Warm-up Skipping', detail: '5 min' },
@@ -48,19 +39,11 @@ export const days = [
         { name: 'Superman Holds', detail: '3 × 12 reps' },
         { name: 'Pike Push-ups', detail: '3 × 10 reps' },
       ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Skipping Intervals', exercises: [
-        { name: 'Skipping — Normal pace', detail: '3 min' },
-        { name: 'Skipping — High knees style', detail: '5 × 90 sec' },
-        { name: 'Skipping — Double unders attempt', detail: '3 × 60 sec' },
-        { name: 'Shadow Boxing', detail: '4 × 2 min' },
-        { name: 'Jumping Jacks', detail: '3 × 50 reps' },
-        { name: 'Cool down stretching', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'day3', num: '03', name: 'WEDNESDAY — LOWER BODY + HIIT', type: 'Legs & Glutes · Metabolic Boost',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Lower Body Strength', exercises: [
         { name: 'Skipping warm-up', detail: '5 min' },
@@ -70,13 +53,6 @@ export const days = [
         { name: 'Wall Sit', detail: '3 × 60 sec' },
         { name: 'Calf Raises', detail: '3 × 25 reps' },
         { name: 'Single Leg Glute Bridge', detail: '3 × 12 each' },
-      ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — HIIT Circuit', exercises: [
-        { name: 'Skipping — Fast', detail: '5 × 2 min' },
-        { name: 'Squat Jumps', detail: '4 × 20 reps' },
-        { name: 'Burpees', detail: '4 × 12 reps' },
-        { name: 'Mountain Climbers', detail: '4 × 40 sec' },
-        { name: 'Cool down + Stretching', detail: '10 min' },
       ]},
     ],
   },
@@ -91,15 +67,11 @@ export const days = [
         { name: 'Hip Flexor Stretch', detail: '2 min each' },
         { name: 'Deep breathing / Anulom Vilom', detail: '10 min' },
       ]},
-      { type: 'evening', variant: 'rest', icon: '🌙', title: 'Evening — Light Walk (terrace/home) + Rest', exercises: [
-        { name: 'Light walk (terrace/indoors)', detail: '20–30 min' },
-        { name: 'Full body stretch', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'day5', num: '05', name: 'FRIDAY — MAX BURN DAY', type: 'Full Body · Peak Intensity',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Tabata + Skipping', exercises: [
         { name: 'Skipping — 10 min continuous', detail: '10 min' },
@@ -108,20 +80,11 @@ export const days = [
         { name: 'Tabata: Jump Squats', detail: '8 rounds' },
         { name: 'Skipping — Finisher', detail: '5 min fast' },
       ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Full Body Strength', exercises: [
-        { name: 'Push-ups', detail: '4 × 20 reps' },
-        { name: 'Bodyweight Squats', detail: '4 × 25 reps' },
-        { name: 'Plank', detail: '3 × 75 sec' },
-        { name: 'Bicycle Crunches', detail: '3 × 25 reps' },
-        { name: 'Glute Bridges', detail: '3 × 20 reps' },
-        { name: 'Russian Twists', detail: '3 × 25 reps' },
-        { name: 'Cool down stretching', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'day6', num: '06', name: 'SATURDAY — CORE FOCUS + SKIPPING', type: 'Belly Targeting · Endurance',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Core Intensive', exercises: [
         { name: 'Skipping warm-up', detail: '5 min' },
@@ -131,13 +94,6 @@ export const days = [
         { name: 'Bicycle Crunches', detail: '4 × 25 reps' },
         { name: 'V-ups', detail: '3 × 12 reps' },
         { name: 'Hollow Body Hold', detail: '3 × 30 sec' },
-      ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Skipping Long Session', exercises: [
-        { name: 'Skipping — Steady pace', detail: '15 min' },
-        { name: 'Skipping — Sprint intervals', detail: '5 × 60 sec' },
-        { name: 'Shadow Boxing', detail: '3 × 3 min' },
-        { name: 'Jumping Jacks', detail: '3 × 60 sec' },
-        { name: 'Stretching', detail: '10 min' },
       ]},
     ],
   },
@@ -159,7 +115,7 @@ export const days = [
 export const gymDays = [
   {
     id: 'gday1', num: '01', name: 'MONDAY — HIIT + CORE', type: 'High Intensity · Full Burn Day',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Cardio Machine HIIT', exercises: [
         { name: 'Warm-up: Treadmill incline walk', detail: '5 min' },
@@ -170,20 +126,11 @@ export const gymDays = [
         { name: 'Box Jumps', detail: '4 × 12 reps' },
         { name: 'Treadmill Cool down', detail: '3 min slow' },
       ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Cable & Core Machines', exercises: [
-        { name: 'Cable Crunches', detail: '3 × 20 reps' },
-        { name: 'Hanging Leg Raises', detail: '3 × 15 reps' },
-        { name: 'Ab Wheel Rollout', detail: '3 × 12 reps' },
-        { name: 'Weighted Russian Twists', detail: '3 × 20 reps' },
-        { name: 'Decline Bench Sit-ups', detail: '3 × 15 reps' },
-        { name: 'Cable Woodchoppers', detail: '3 × 12 each' },
-        { name: 'Stretching / Cool down', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'gday2', num: '02', name: 'TUESDAY — STRENGTH + CARDIO MACHINES', type: 'Muscle Building · Fat Burn',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Upper Body Strength', exercises: [
         { name: 'Warm-up: Rowing Machine', detail: '5 min' },
@@ -194,19 +141,11 @@ export const gymDays = [
         { name: 'Dumbbell Shoulder Press', detail: '3 × 12 reps' },
         { name: 'Tricep Rope Pushdown', detail: '3 × 15 reps' },
       ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Cardio Machine Intervals', exercises: [
-        { name: 'Assault Bike — Normal pace', detail: '3 min' },
-        { name: 'Rowing Machine Intervals', detail: '5 × 90 sec' },
-        { name: 'Battle Ropes', detail: '3 × 60 sec' },
-        { name: 'Treadmill Shadow-box Pace', detail: '4 × 2 min' },
-        { name: 'Jumping Jacks', detail: '3 × 50 reps' },
-        { name: 'Cool down stretching', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'gday3', num: '03', name: 'WEDNESDAY — LOWER BODY + HIIT', type: 'Legs & Glutes · Metabolic Boost',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Lower Body Strength', exercises: [
         { name: 'Stationary Bike warm-up', detail: '5 min' },
@@ -216,13 +155,6 @@ export const gymDays = [
         { name: 'Leg Press Machine', detail: '3 × 15 reps' },
         { name: 'Leg Curl Machine', detail: '3 × 15 reps' },
         { name: 'Standing Calf Raise Machine', detail: '3 × 20 reps' },
-      ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — HIIT Circuit', exercises: [
-        { name: 'Treadmill Sprints', detail: '5 × 2 min' },
-        { name: 'Kettlebell Swings', detail: '4 × 20 reps' },
-        { name: 'Battle Ropes', detail: '4 × 40 sec' },
-        { name: 'Rowing Machine Sprint', detail: '4 × 250m' },
-        { name: 'Cool down + Stretching', detail: '10 min' },
       ]},
     ],
   },
@@ -237,15 +169,11 @@ export const gymDays = [
         { name: 'Shoulder Mobility Drills', detail: '5 min' },
         { name: 'Deep breathing / Anulom Vilom', detail: '5 min' },
       ]},
-      { type: 'evening', variant: 'rest', icon: '🌙', title: 'Evening — Light Treadmill Walk + Rest', exercises: [
-        { name: 'Treadmill walk (flat, easy pace)', detail: '20–30 min' },
-        { name: 'Full body stretch', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'gday5', num: '05', name: 'FRIDAY — MAX BURN DAY', type: 'Full Body · Peak Intensity',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Tabata on Machines', exercises: [
         { name: 'Rowing Machine — 10 min continuous', detail: '10 min' },
@@ -254,20 +182,11 @@ export const gymDays = [
         { name: 'Tabata: Box Jumps', detail: '8 rounds' },
         { name: 'Treadmill Finisher Sprint', detail: '5 min fast' },
       ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Full Body Strength', exercises: [
-        { name: 'Barbell Deadlifts', detail: '4 × 10 reps' },
-        { name: 'Barbell Bench Press', detail: '4 × 10 reps' },
-        { name: 'Barbell Back Squats', detail: '4 × 10 reps' },
-        { name: 'Assisted Pull-up Machine', detail: '3 × 10 reps' },
-        { name: 'Dumbbell Rows', detail: '3 × 12 each' },
-        { name: 'Cable Crunches', detail: '3 × 20 reps' },
-        { name: 'Cool down stretching', detail: '10 min' },
-      ]},
     ],
   },
   {
     id: 'gday6', num: '06', name: 'SATURDAY — CORE FOCUS + CARDIO', type: 'Belly Targeting · Endurance',
-    tags: ['morning', 'evening'],
+    tags: ['morning'],
     sessions: [
       { type: 'morning', icon: '☀️', title: 'Morning — 6:00 AM (60 min) — Core Machine Intensive', exercises: [
         { name: "Captain's Chair Leg Raises", detail: '4 × 15 reps' },
@@ -277,13 +196,6 @@ export const gymDays = [
         { name: 'Hanging Windshield Wipers', detail: '3 × 10 each' },
         { name: 'Decline Bench Sit-ups', detail: '3 × 20 reps' },
         { name: 'Side Plank (each side)', detail: '3 × 45 sec' },
-      ]},
-      { type: 'evening', icon: '🌙', title: 'Evening — 5:30 PM (60 min) — Cardio Machine Long Session', exercises: [
-        { name: 'Rowing Machine — Steady pace', detail: '15 min' },
-        { name: 'Treadmill Sprint Intervals', detail: '5 × 60 sec' },
-        { name: 'Assault Bike — Shadow pace', detail: '3 × 3 min' },
-        { name: 'Jumping Jacks', detail: '3 × 60 sec' },
-        { name: 'Stretching', detail: '10 min' },
       ]},
     ],
   },
@@ -325,12 +237,12 @@ export const meals = [
     'Big salad: cucumber, tomato, onion, carrots',
     'OR brown rice + rajma/chhole + salad',
   ]},
-  { time: '4:00 PM · Pre-Evening Workout', title: 'Snack 2', items: [
+  { time: '4:00 PM · Afternoon', title: 'Snack 2', items: [
     'Sprouts chaat (moong/chana) OR',
     'Roasted chana + buttermilk',
     '1 fruit OR handful of makhana',
   ]},
-  { time: '7:30 PM · Post-Evening Workout', title: 'Dinner (Light)', items: [
+  { time: '7:30 PM · Evening', title: 'Dinner (Light)', items: [
     '1–2 rotis + sabzi OR moong dal khichdi',
     'Vegetable soup / dal soup',
     '1 bowl curd',
